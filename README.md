@@ -1,16 +1,12 @@
-## Hi there 👋
+# Hi, I'm Yazid 👋
 
-<!--
-**iamyazidofficial-git/iamyazidofficial-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> whoami
+Full-Stack Developer
+MERN Stack Developer
+React.js Frontend Developer
+Node.js & Express Backend Developer
+Python & FastAPI Developer
+MongoDB & Database Designer
+AWS Cloud & Deployment Engineer
+DSA Problem Solver
+LLM & RAG Developer
