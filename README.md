@@ -1,12 +1,13 @@
-# Hi, I'm Yazid 👋
+# Hi there, I'm Yazid 👋
 
-> whoami
+### > whoami
+
 Full-Stack Developer
 MERN Stack Developer
 React.js Frontend Developer
 Node.js & Express Backend Developer
 Python & FastAPI Developer
-MongoDB & Database Designer
+MongoDB & Database Architect
 AWS Cloud & Deployment Engineer
-DSA Problem Solver
+Data Structures & Algorithms (DSA)
 LLM & RAG Developer
